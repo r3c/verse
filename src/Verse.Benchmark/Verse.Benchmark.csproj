@@ -14,7 +14,7 @@
 
     <ItemGroup>
         <PackageReference Include="BenchmarkDotNet" Version="0.15.4" />
-        <PackageReference Include="CompareNETObjects" Version="4.84.0" />
+        <PackageReference Include="CompareNETObjects" Version="4.85.0" />
         <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
     </ItemGroup>
 </Project>
